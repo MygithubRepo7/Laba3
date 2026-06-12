@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#07111F"
+    android:fillViewport="true"
+    android:paddingTop="50dp"
+    android:paddingBottom="50dp"
+    android:paddingStart="22dp"
+    android:paddingEnd="22dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Дневник здоровья зубов"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Чистка зубов и визиты к врачу"
+            android:textColor="#8EA3B8"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:layout_marginBottom="22dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#111827"
+            android:padding="18dp"
+            android:layout_marginBottom="16dp">
+
+            <EditText
+                android:id="@+id/titleInput"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Название напоминания"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:backgroundTint="#38BDF8"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/dateText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Дата начала:"
+                android:textColor="#E2E8F0"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/dateButton"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Выбрать дату"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/timeText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Время:"
+                android:textColor="#E2E8F0"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/timeButton"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Выбрать время"
+                android:layout_marginBottom="10dp" />
+
+            <Switch
+                android:id="@+id/enableSwitch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Включить уведомление"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:layout_marginBottom="10dp" />
+
+            <CheckBox
+                android:id="@+id/mon"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Понедельник"
+                android:textColor="#FFFFFF" />
+
+            <CheckBox
+                android:id="@+id/tue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Вторник"
+                android:textColor="#FFFFFF" />
+
+            <CheckBox
+                android:id="@+id/wed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Среда"
+                android:textColor="#FFFFFF" />
+
+            <CheckBox
+                android:id="@+id/thu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Четверг"
+                android:textColor="#FFFFFF" />
+
+            <CheckBox
+                android:id="@+id/fri"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Пятница"
+                android:textColor="#FFFFFF" />
+
+            <CheckBox
+                android:id="@+id/sat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Суббота"
+                android:textColor="#FFFFFF" />
+
+            <CheckBox
+                android:id="@+id/sun"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Воскресенье"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/saveButton"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="Добавить напоминание"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#059669"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/cancelButton"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Очистить форму"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#334155" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Мои напоминания"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:id="@+id/remindersList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+
+</ScrollView>
